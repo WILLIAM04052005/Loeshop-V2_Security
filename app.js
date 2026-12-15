@@ -38,7 +38,7 @@ for (const [o, it, t] of [
   ["lea@leoshop.fr", "T-shirt Leonis", 19],
 ]) db.prepare("INSERT INTO orders (owner, items, total) VALUES (?, ?, ?)").run(o, it, t);
 
-// --- JWT maison (HS256) ---
+// JWT maison (HS256
 // CORRECTION : secret fort et aléatoire (en production : variable d'environnement / coffre-fort).
 const SECRET = process.env.JWT_SECRET || crypto.randomBytes(32).toString("hex");
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
@@ -79,7 +79,7 @@ function roleEnBase(email) {
   return u ? u.role : null;
 }
 
-// --- Routes ---
+// Routes
 app.post("/login", (req, res) => {
   const { email, password } = req.body;
   const u = db.prepare("SELECT * FROM users WHERE email = ? AND password = ?").get(String(email), String(password));
