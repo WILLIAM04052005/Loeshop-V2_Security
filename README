@@ -1,4 +1,4 @@
-# TP 3 — Authentification, sessions et contrôle d'accès
+# TP 3 - Authentification, sessions et contrôle d'accès
  
 Sécurité des applications · Jour 3
  
@@ -6,7 +6,7 @@ TP pratique sur l'**authentification**, la **gestion de session** et le **contr�
  
 On passe de « ce que l'utilisateur envoie » (TP2) à « qui il est et ce qu'il a le droit de faire » : **OWASP A07** (défauts d'authentification) et **A01** (contrôle d'accès cassé).
  
-> ⚠️ **Cadre légal.** Travailler **uniquement** sur DVWA et LeoShop, en local, sur ses propres machines. Attaquer un système sans autorisation écrite est un délit (art. 323-1 du Code pénal : jusqu'à 3 ans de prison et 100 000 € d'amende).
+> **Cadre légal.** Travailler **uniquement** sur DVWA et LeoShop, en local, sur ses propres machines. Attaquer un système sans autorisation écrite est un délit (art. 323-1 du Code pénal : jusqu'à 3 ans de prison et 100 000 € d'amende).
  
 ---
  
