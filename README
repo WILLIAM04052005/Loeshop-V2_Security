@@ -34,8 +34,7 @@ cd DVWA && docker compose up -d
 ```bash
 mkdir leoshop-v2 && cd leoshop-v2
 npm init -y && npm install express@4
-# copier app.js dans ce dossier
-node app.js        # -> LeoShop v2 sur http://localhost:3000
+node app.js      
 ```
  
 > LeoShop v2 est une **API** : `http://localhost:3000` affiche « Cannot GET / », c'est normal. On l'interroge avec `curl`.
